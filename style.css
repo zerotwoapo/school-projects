@@ -141,7 +141,7 @@ body {
     display: flex;
     padding: 5px;
 }
-.ata{
+.a{
     width: 100%;
     height: 335px;
     display: flex;
@@ -149,7 +149,7 @@ body {
     align-items: center;
 }
 
-.enes{
+.t{
     width: 275px;
     height: 300px;
     background-color: rgb(79, 3, 79);
@@ -169,3 +169,4 @@ body {
 .br{
     font-size: 40px;
 }
+
